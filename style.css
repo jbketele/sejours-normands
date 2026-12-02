@@ -1,0 +1,238 @@
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+    --blue: #034462;
+    --blue-light: #345C72;
+    --beige: #FAF7EB;
+    --white: #FFFFFF;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Raleway', sans-serif;
+    color: var(--blue);
+
+    background: linear-gradient(160deg,
+            #DCECF5 0%,
+            #EDF1EF 45%,
+            var(--beige) 100%);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px 25px;
+}
+
+.logo {
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+/* Titre principal */
+
+.title h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    color: var(--blue-light);
+}
+
+/* =========================
+   LOGEMENTS
+========================= */
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+
+    width: 100%;
+    max-width: 480px;
+    margin: 10px auto 30px;
+    padding: 0 20px;
+}
+
+.logement {
+    text-align: center;
+    padding: 12px 12px 25px;
+
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(3, 68, 98, 0.10);
+}
+
+/* =========================
+   PHOTOS
+========================= */
+
+.image {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Titres des logements */
+
+.logement h2 {
+    margin: 20px 0 18px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--blue);
+}
+
+/* =========================
+   BOUTONS
+========================= */
+
+.logement a {
+    display: inline-block;
+    padding: 12px 22px;
+
+    background-color: var(--blue);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 30px;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.logement a:hover {
+    background-color: var(--blue-light);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    text-align: center;
+    padding: 25px 20px 35px;
+}
+
+.footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--blue);
+}
+
+/* =========================
+   TABLETTE
+========================= */
+
+@media screen and (min-width: 600px) {
+
+    .title {
+        padding-top: 40px;
+        padding-bottom: 30px;
+    }
+
+    .logo {
+        width: 165px;
+    }
+
+    .title h1 {
+        font-size: 1.5rem;
+    }
+
+    .content {
+        max-width: 750px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .image {
+        height: 250px;
+    }
+
+    .footer p {
+        font-size: 1.2rem;
+    }
+}
+
+/* =========================
+   DESKTOP
+========================= */
+
+@media screen and (min-width: 1024px) {
+
+    .title {
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+
+    .logo {
+        width: 180px;
+    }
+
+    .title h1 {
+        font-size: 1.7rem;
+    }
+
+    .content {
+        max-width: 1000px;
+        gap: 35px;
+    }
+
+    .logement {
+        padding: 15px 15px 30px;
+        transition: transform 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+    .logement:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(3, 68, 98, 0.16);
+    }
+
+    .image {
+        height: 320px;
+    }
+
+    .logement h2 {
+        font-size: 1.8rem;
+    }
+
+    .logement a {
+        font-size: 0.9rem;
+        padding: 13px 25px;
+    }
+
+    .footer {
+        padding: 35px 20px 45px;
+    }
+
+    .footer p {
+        font-size: 1.3rem;
+    }
+}
